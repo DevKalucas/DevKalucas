@@ -75,6 +75,18 @@ Got an app idea? Open an issue or just say hi.
       <img src="https://img.shields.io/badge/TypeScript-0F1B33?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript"/> <img src="https://img.shields.io/badge/Web-1D4ED8?style=flat-square" alt="Web"/>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>VINTO</h3>
+      One album a day, given a proper listen. Get a Daily Spin, rate it, pick your top 3 tracks, write a review and build a record of your music taste.<br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-0F1B33?style=flat-square&logo=flutter&logoColor=60A5FA" alt="Flutter"/> <img src="https://img.shields.io/badge/Supabase-0F1B33?style=flat-square&logo=supabase&logoColor=60A5FA" alt="Supabase"/> <img src="https://img.shields.io/badge/Mobile-1D4ED8?style=flat-square" alt="Mobile"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Hopeport Studios</h3>
+      The homepage of my studio for independent apps, tools and experiments, built as a static site with playful motion and custom-drawn art.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-0F1B33?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-0F1B33?style=flat-square&logo=react&logoColor=60A5FA" alt="React"/> <img src="https://img.shields.io/badge/Web-1D4ED8?style=flat-square" alt="Web"/>
+    </td>
+  </tr>
 </table>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
